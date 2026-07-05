@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #faf8f4;
+  color: #1a1d29;
+}
+
+@layer components {
+  .lp-label {
+    @apply inline-block text-xs font-semibold uppercase tracking-[0.2em] text-gold-dark;
+  }
+
+  .lp-card {
+    @apply bg-white border border-navy/10 rounded-none transition-colors duration-200 hover:border-navy/30;
+  }
+
+  .lp-btn-primary {
+    @apply inline-flex items-center justify-center rounded-none bg-navy text-white font-medium
+      hover:bg-navy-light transition-colors duration-200 border border-navy;
+  }
+
+  .lp-btn-outline {
+    @apply inline-flex items-center justify-center rounded-none border border-navy/30 text-navy font-medium
+      hover:border-navy hover:bg-navy hover:text-white transition-colors duration-200;
+  }
+
+  .lp-section {
+    @apply bg-paper;
+  }
+
+  .lp-section-alt {
+    @apply bg-parchment;
+  }
+
+  .lp-rule {
+    @apply border-t border-navy/10;
+  }
+
+  .lp-eyebrow {
+    @apply font-serif italic text-gold-dark text-sm tracking-wide;
+  }
+}
